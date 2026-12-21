@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.16.0
+
+- A skill asked for inside another repo is still a forge run: a brief from another session or a skill folder in a
+  bigger project covers Phase 2 only; every other phase still runs, and it gets its own public repo unless the owner
+  says "private".
+- Phase 0 keeps its work: `launch/prior-art.md` holds the similar-skills table, the description the owner saw and the
+  outside review (council, second model or reviewer agent) with what was adopted and rejected. Gate 0 asks for it.
+- Preflight 3: ask for both billed tests (trigger test, bench) in the first reply.
+- `readiness.sh` scores "prior art and outside review recorded". Launch checklist rows u and v.
+
 ## 0.15.0
 
 - One author, checked three ways. New `scripts/owner_only.sh OWNER/REPO [dir] [--apply]` reads every author and

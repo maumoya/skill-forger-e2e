@@ -89,6 +89,8 @@ hdr=(assets/header*.svg docs/header*.svg header*.svg); byline=0
 for h in ${hdr[@]+"${hdr[@]}"}; do [ -f "$h" ] || continue; grep -qE 'id="byline-photo"|url\(#ps\)' "$h" && byline=1; done
 gate 2 "header carries the owner photo byline" "$byline" "make_header.sh ... --photo me.png --by \"Full Name\" --handle @you"
 gate 2 "README has a dated Results section" "$(yes grep -qiE '^#+ *results.*20[0-9]{2}-[0-9]{2}-[0-9]{2}' README.md)" "## Results (measured YYYY-MM-DD): method + numbers from a run you can repeat"
+# Phase 0 kept (miss 2026-12-21): the prior-art table and the outside review, with what was adopted and rejected.
+check 2 "prior art and outside review recorded (launch/prior-art.md)" "$(yes grep -qiE '^#+ *adopted' launch/prior-art.md)" "launch/prior-art.md: similar skills table, then ## Adopted and ## Rejected from the outside review"
 # Owner-only authorship: no AI co-author trailers or AI "generated" footers in commit messages or tracked files.
 # The pattern is built from parts so this script does not match itself.
 ai='(claude|anthropic|copilot|openai|chatgpt|codex|gemini|cursor|devin|aider)'

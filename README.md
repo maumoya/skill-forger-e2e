@@ -34,7 +34,10 @@ itself, end to end: push, PR, merge, signed tag, release, Marketplace, settings 
   release: header banner with your photo byline, demo video card, result card, dated Results, owner-only authorship,
   Scorecard ≥ 7.4, Best Practices passing at 100%, private reporting, a ruleset, a signed, Verified head commit and release
   tag, social preview set, your profile README row, your portfolio site card, and no dead README links.
-- **Preflight + Launch checklist (a-q), swept three times** before every done report, each row with its proof
+- **Works for a skill built inside another repo**: a session brief or a `skills/` folder in a bigger project still
+  runs every phase. Phase 0 keeps `launch/prior-art.md`: similar skills, the description you saw, and an outside
+  review (council, second model or reviewer agent) with what was adopted and rejected. `readiness.sh` scores it.
+- **Preflight + Launch checklist (a-v), swept three times** before every done report, each row with its proof
   command: the request is itemized first, your standing preferences loaded, and "done" needs a rendered read-back of
   the README, profile and site, not just a merge. Built from an audit of ~40 real "you missed a step" corrections. With
   [adhd-status](https://github.com/maumoya/adhd-status) installed it becomes one tiny status table, so nothing is missed.
@@ -133,7 +136,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: maumoya/skill-forger-e2e@v0.15.0 # or pin the tag's full commit SHA
+      - uses: maumoya/skill-forger-e2e@v0.16.0 # or pin the tag's full commit SHA
         with:
           min-score: 80
           ship-gates: true # fail below Scorecard 7.4, Best Practices passing, reporting on, ruleset
